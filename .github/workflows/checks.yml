@@ -34,6 +34,6 @@ jobs:
           trap 'docker compose down -v' EXIT
           docker compose up --build -d
           curl --fail --retry 20 --retry-all-errors --retry-delay 2 http://127.0.0.1:8765/health
-          curl --fail http://127.0.0.1:8765/demo/ | grep -q StudyAgent
+          curl --fail http://127.0.0.1:8765/demo/ | grep -q 'StudyNote Agent'
           docker compose exec -T db psql -U notebook -d notebook -Atc "SELECT extname FROM pg_extension WHERE extname='vector'" | grep -qx vector
           curl --fail -H "Authorization: Bearer $AGENT_TOKENS" -H 'Content-Type: application/json' --data @examples/physics.json http://127.0.0.1:8765/v1/runs | grep -q completed

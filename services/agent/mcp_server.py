@@ -12,7 +12,7 @@ from .search import bm25
 
 
 def create_server(task: Task):
-    server = FastMCP("StudyAgent personal notebook")
+    server = FastMCP("StudyNote Agent personal notebook")
     by_id = {s.id: s for s in task.sources}
 
     @server.tool()

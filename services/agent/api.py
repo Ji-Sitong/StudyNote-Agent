@@ -33,7 +33,7 @@ def create_app():
         )
     Gateway()
     store = Store(os.getenv("DATABASE_URL", "sqlite:///agent.sqlite"))
-    app = FastAPI(title="StudyAgent", version="0.3.0")
+    app = FastAPI(title="StudyNote Agent", version="0.3.0")
     limit = asyncio.Semaphore(4)
 
     def identity(authorization: Annotated[str, Header()] = ""):
