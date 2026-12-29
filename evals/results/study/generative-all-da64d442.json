@@ -1,0 +1,1850 @@
+{
+  "strategy": "generative",
+  "run": "generative-all-da64d442",
+  "fixture_sha256": "bd9388a1ed5cb651c2f2e8a4c684a31ecfce18e4f26c2315cc7120cf325b3e5f",
+  "model": "qwen3",
+  "embedding": "qwen3-embedding",
+  "rows": [
+    {
+      "case": "lesson-01-direct",
+      "split": "dev",
+      "category": "direct",
+      "status": "needs_input",
+      "expected": [
+        "p"
+      ],
+      "cited": [],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "p",
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "clarify"
+      ],
+      "ms": 1061,
+      "tokens": 151,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-paraphrase",
+      "split": "dev",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1016,
+      "tokens": 134,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-time",
+      "split": "dev",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3500,
+      "tokens": 448,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-gap",
+      "split": "dev",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "c",
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "p",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1514,
+      "tokens": 259,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-review",
+      "split": "dev",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 797,
+      "tokens": 177,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-absent",
+      "split": "dev",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "n"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 655,
+      "tokens": 160,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-direct",
+      "split": "dev",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 656,
+      "tokens": 175,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-paraphrase",
+      "split": "dev",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1842,
+      "tokens": 295,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-time",
+      "split": "dev",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 686,
+      "tokens": 180,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-gap",
+      "split": "dev",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1047,
+      "tokens": 228,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-review",
+      "split": "dev",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "p",
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1016,
+      "tokens": 221,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-absent",
+      "split": "dev",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "p"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "c",
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1125,
+      "tokens": 223,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-direct",
+      "split": "dev",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3266,
+      "tokens": 452,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-paraphrase",
+      "split": "dev",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3295,
+      "tokens": 441,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-time",
+      "split": "dev",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 656,
+      "tokens": 123,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-gap",
+      "split": "dev",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1202,
+      "tokens": 218,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-review",
+      "split": "dev",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3295,
+      "tokens": 457,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-absent",
+      "split": "dev",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "n"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3281,
+      "tokens": 452,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 765,
+      "tokens": 136,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3250,
+      "tokens": 451,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c",
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 750,
+      "tokens": 172,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3218,
+      "tokens": 492,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3282,
+      "tokens": 485,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "c"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 702,
+      "tokens": 157,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3188,
+      "tokens": 458,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3250,
+      "tokens": 450,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3281,
+      "tokens": 448,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "c",
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3313,
+      "tokens": 470,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3186,
+      "tokens": 451,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "c"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 781,
+      "tokens": 145,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 704,
+      "tokens": 129,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3202,
+      "tokens": 450,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 2655,
+      "tokens": 390,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3250,
+      "tokens": 496,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "c",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1343,
+      "tokens": 226,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "p"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 2297,
+      "tokens": 365,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 983,
+      "tokens": 204,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 719,
+      "tokens": 138,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 766,
+      "tokens": 154,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3359,
+      "tokens": 495,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 891,
+      "tokens": 193,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "n"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 702,
+      "tokens": 170,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3218,
+      "tokens": 463,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3265,
+      "tokens": 451,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 703,
+      "tokens": 172,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1250,
+      "tokens": 225,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 922,
+      "tokens": 194,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "n"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 719,
+      "tokens": 172,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "c",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3250,
+      "tokens": 459,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3233,
+      "tokens": 455,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3125,
+      "tokens": 436,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "c",
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 842,
+      "tokens": 179,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "c",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 843,
+      "tokens": 154,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "n"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 827,
+      "tokens": 151,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 780,
+      "tokens": 131,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3297,
+      "tokens": 450,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3218,
+      "tokens": 448,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "c",
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 3297,
+      "tokens": 473,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 968,
+      "tokens": 178,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "completed",
+      "expected": [],
+      "cited": [
+        "c"
+      ],
+      "term_present": null,
+      "passed": false,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "search",
+        "read",
+        "model",
+        "source_fallback",
+        "validate_sources"
+      ],
+      "ms": 1000,
+      "tokens": 166,
+      "calls": 2
+    }
+  ],
+  "metrics": {
+    "dev": {
+      "checks": [
+        8,
+        18
+      ],
+      "recall_at_3": [
+        15,
+        18
+      ],
+      "citation_precision": [
+        11,
+        20
+      ],
+      "abstain": [
+        0,
+        3
+      ],
+      "p50_ms": 1093.0,
+      "p95_ms": 3500,
+      "reported_tokens": 4794,
+      "calls": 36,
+      "fallback": 17,
+      "categories": {
+        "absent": [
+          0,
+          3
+        ],
+        "direct": [
+          2,
+          3
+        ],
+        "gap": [
+          2,
+          3
+        ],
+        "paraphrase": [
+          1,
+          3
+        ],
+        "review": [
+          1,
+          3
+        ],
+        "time": [
+          2,
+          3
+        ]
+      }
+    },
+    "holdout": {
+      "checks": [
+        19,
+        42
+      ],
+      "recall_at_3": [
+        29,
+        42
+      ],
+      "citation_precision": [
+        26,
+        49
+      ],
+      "abstain": [
+        0,
+        7
+      ],
+      "p50_ms": 1820.0,
+      "p95_ms": 3297,
+      "reported_tokens": 13082,
+      "calls": 84,
+      "fallback": 42,
+      "categories": {
+        "absent": [
+          0,
+          7
+        ],
+        "direct": [
+          2,
+          7
+        ],
+        "gap": [
+          4,
+          7
+        ],
+        "paraphrase": [
+          6,
+          7
+        ],
+        "review": [
+          2,
+          7
+        ],
+        "time": [
+          5,
+          7
+        ]
+      }
+    }
+  }
+}

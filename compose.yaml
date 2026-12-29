@@ -1,0 +1,41 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: notebook
+      POSTGRES_USER: notebook
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+    volumes:
+      - notebooks:/var/lib/postgresql/data
+      - ./scripts/pgvector.sql:/docker-entrypoint-initdb.d/01-vector.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U notebook -d notebook"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8765:8765"
+    environment:
+      DATABASE_URL: postgresql+psycopg://notebook:${POSTGRES_PASSWORD}@db:5432/notebook
+      AGENT_TOKENS: ${AGENT_TOKENS:?set AGENT_TOKENS}
+      VECTOR_BACKEND: pgvector
+      MODEL_BASE: ${MODEL_BASE:-}
+      MODEL: ${MODEL:-}
+      MODEL_KEY: ${MODEL_KEY:-}
+      EMBEDDING_BASE: ${EMBEDDING_BASE:-}
+      EMBEDDING_KEY: ${EMBEDDING_KEY:-}
+      LLAMA_JSON: ${LLAMA_JSON:-0}
+      LOCAL_PLANNER: ${LOCAL_PLANNER:-0}
+      TRACE_TRANSPORT: ${TRACE_TRANSPORT:-sdk}
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-}
+      TRACE_ENABLED: ${TRACE_ENABLED:-0}
+      LANGFUSE_BASE_URL: ${LANGFUSE_BASE_URL:-}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+volumes:
+  notebooks:

@@ -1,0 +1,1910 @@
+{
+  "strategy": "planned",
+  "run": "planned-all-2ed50d8f",
+  "fixture_sha256": "bd9388a1ed5cb651c2f2e8a4c684a31ecfce18e4f26c2315cc7120cf325b3e5f",
+  "model": "qwen3",
+  "embedding": "qwen3-embedding",
+  "rows": [
+    {
+      "case": "lesson-01-direct",
+      "split": "dev",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "t"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "source_rerank",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 18312,
+      "tokens": 179,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-paraphrase",
+      "split": "dev",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 827,
+      "tokens": 196,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-time",
+      "split": "dev",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 921,
+      "tokens": 150,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-gap",
+      "split": "dev",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 967,
+      "tokens": 180,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-review",
+      "split": "dev",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 812,
+      "tokens": 146,
+      "calls": 2
+    },
+    {
+      "case": "lesson-01-absent",
+      "split": "dev",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 436,
+      "tokens": 13,
+      "calls": 1
+    },
+    {
+      "case": "lesson-02-direct",
+      "split": "dev",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 890,
+      "tokens": 154,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-paraphrase",
+      "split": "dev",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "c",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 796,
+      "tokens": 223,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-time",
+      "split": "dev",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 983,
+      "tokens": 165,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-gap",
+      "split": "dev",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 780,
+      "tokens": 192,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-review",
+      "split": "dev",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 906,
+      "tokens": 167,
+      "calls": 2
+    },
+    {
+      "case": "lesson-02-absent",
+      "split": "dev",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 297,
+      "tokens": 12,
+      "calls": 1
+    },
+    {
+      "case": "lesson-03-direct",
+      "split": "dev",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 843,
+      "tokens": 143,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-paraphrase",
+      "split": "dev",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c",
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 843,
+      "tokens": 200,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-time",
+      "split": "dev",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 813,
+      "tokens": 147,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-gap",
+      "split": "dev",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 844,
+      "tokens": 175,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-review",
+      "split": "dev",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 1047,
+      "tokens": 156,
+      "calls": 2
+    },
+    {
+      "case": "lesson-03-absent",
+      "split": "dev",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 311,
+      "tokens": 11,
+      "calls": 1
+    },
+    {
+      "case": "lesson-04-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "t"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "source_rerank",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 843,
+      "tokens": 179,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "p",
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 827,
+      "tokens": 186,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 812,
+      "tokens": 149,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p",
+        "t"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 842,
+      "tokens": 212,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "t"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "source_rerank",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 1046,
+      "tokens": 185,
+      "calls": 2
+    },
+    {
+      "case": "lesson-04-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 327,
+      "tokens": 13,
+      "calls": 1
+    },
+    {
+      "case": "lesson-05-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 781,
+      "tokens": 143,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c",
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 828,
+      "tokens": 202,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 828,
+      "tokens": 150,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 906,
+      "tokens": 178,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 859,
+      "tokens": 149,
+      "calls": 2
+    },
+    {
+      "case": "lesson-05-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 297,
+      "tokens": 12,
+      "calls": 1
+    },
+    {
+      "case": "lesson-06-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 766,
+      "tokens": 151,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 813,
+      "tokens": 153,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 813,
+      "tokens": 150,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 827,
+      "tokens": 185,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 1360,
+      "tokens": 174,
+      "calls": 2
+    },
+    {
+      "case": "lesson-06-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 327,
+      "tokens": 10,
+      "calls": 1
+    },
+    {
+      "case": "lesson-07-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "t"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "source_rerank",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 842,
+      "tokens": 187,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "n"
+      ],
+      "term_present": false,
+      "passed": false,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 782,
+      "tokens": 186,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 781,
+      "tokens": 152,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 827,
+      "tokens": 186,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 1077,
+      "tokens": 163,
+      "calls": 2
+    },
+    {
+      "case": "lesson-07-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 313,
+      "tokens": 12,
+      "calls": 1
+    },
+    {
+      "case": "lesson-08-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 938,
+      "tokens": 150,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 1188,
+      "tokens": 184,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 921,
+      "tokens": 151,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 812,
+      "tokens": 186,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 920,
+      "tokens": 156,
+      "calls": 2
+    },
+    {
+      "case": "lesson-08-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 311,
+      "tokens": 13,
+      "calls": 1
+    },
+    {
+      "case": "lesson-09-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 844,
+      "tokens": 148,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 875,
+      "tokens": 158,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 983,
+      "tokens": 152,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 829,
+      "tokens": 181,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 860,
+      "tokens": 153,
+      "calls": 2
+    },
+    {
+      "case": "lesson-09-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 297,
+      "tokens": 14,
+      "calls": 1
+    },
+    {
+      "case": "lesson-10-direct",
+      "split": "holdout",
+      "category": "direct",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 827,
+      "tokens": 151,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-paraphrase",
+      "split": "holdout",
+      "category": "paraphrase",
+      "status": "completed",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p",
+        "n"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 842,
+      "tokens": 183,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-time",
+      "split": "holdout",
+      "category": "time",
+      "status": "completed",
+      "expected": [
+        "c"
+      ],
+      "cited": [
+        "c"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "c"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 796,
+      "tokens": 150,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-gap",
+      "split": "holdout",
+      "category": "gap",
+      "status": "completed",
+      "expected": [
+        "n",
+        "p"
+      ],
+      "cited": [
+        "n",
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "n",
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 797,
+      "tokens": 186,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-review",
+      "split": "holdout",
+      "category": "review",
+      "status": "draft",
+      "expected": [
+        "p"
+      ],
+      "cited": [
+        "p"
+      ],
+      "term_present": true,
+      "passed": true,
+      "retrieved": [
+        "p"
+      ],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "read",
+        "plan_use",
+        "select_evidence",
+        "model",
+        "verified_quote",
+        "validate_sources"
+      ],
+      "ms": 1108,
+      "tokens": 162,
+      "calls": 2
+    },
+    {
+      "case": "lesson-10-absent",
+      "split": "holdout",
+      "category": "absent",
+      "status": "needs_input",
+      "expected": [],
+      "cited": [],
+      "term_present": null,
+      "passed": true,
+      "retrieved": [],
+      "tools": [
+        "rrf",
+        "scope_filter",
+        "search",
+        "insufficient_evidence"
+      ],
+      "ms": 312,
+      "tokens": 12,
+      "calls": 1
+    }
+  ],
+  "metrics": {
+    "dev": {
+      "checks": [
+        18,
+        18
+      ],
+      "recall_at_3": [
+        18,
+        18
+      ],
+      "citation_precision": [
+        18,
+        18
+      ],
+      "abstain": [
+        3,
+        3
+      ],
+      "p50_ms": 843.0,
+      "p95_ms": 18312,
+      "reported_tokens": 2609,
+      "calls": 33,
+      "fallback": 0,
+      "categories": {
+        "absent": [
+          3,
+          3
+        ],
+        "direct": [
+          3,
+          3
+        ],
+        "gap": [
+          3,
+          3
+        ],
+        "paraphrase": [
+          3,
+          3
+        ],
+        "review": [
+          3,
+          3
+        ],
+        "time": [
+          3,
+          3
+        ]
+      }
+    },
+    "holdout": {
+      "checks": [
+        40,
+        42
+      ],
+      "recall_at_3": [
+        42,
+        42
+      ],
+      "citation_precision": [
+        40,
+        42
+      ],
+      "abstain": [
+        7,
+        7
+      ],
+      "p50_ms": 827.5,
+      "p95_ms": 1108,
+      "reported_tokens": 5957,
+      "calls": 77,
+      "fallback": 0,
+      "categories": {
+        "absent": [
+          7,
+          7
+        ],
+        "direct": [
+          7,
+          7
+        ],
+        "gap": [
+          7,
+          7
+        ],
+        "paraphrase": [
+          5,
+          7
+        ],
+        "review": [
+          7,
+          7
+        ],
+        "time": [
+          7,
+          7
+        ]
+      }
+    }
+  }
+}
