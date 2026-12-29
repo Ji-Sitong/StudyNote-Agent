@@ -1,4 +1,4 @@
-# 学习工作台 · Agent Core 0.3
+# 学习工作台 · Agent Core 0.4
 
 面向课堂复习的 Python 服务与浏览器界面。可以选择手写笔记转出的文字、讲义或字幕，核对引用，找出可能遗漏的条件，生成待确认的复习卡。独立服务及演示采用 MIT 许可证。
 
@@ -56,8 +56,13 @@ MCP 通过 `python -m services.agent.mcp_server --input examples/physics.json` �
 
 ~~~sh
 python -m pytest -q tests
-python -m evals.study --strategy lexical --split all
-python -m evals.study --strategy planned --split all
+python -m evals.benchmark
 ~~~
 
-最后一条需要本机模型和向量服务。附加 --publish 只会写到配置的回环 Langfuse。完整实验数据见 [评测记录](STUDY_REPORT.md)。
+此处 benchmark 为服务内部的故障注入及工具回归。60 道课堂合成题和诊断报告已移至 [AgentEval](https://github.com/Ji-Sitong/AgentEval)。从 AgentEval 根目录执行 `python -m evals.live` 连接本仓库，默认只用本机 /demo/run。模型实验的预计算、开关及限制见[本地适配器](https://github.com/Ji-Sitong/AgentEval/tree/main/evals)。
+
+## 0.4 执行证据
+
+单次任务返回 first_retrieval 字段，最多五个首轮来源 ID。最终 citations 可包含关键词重查后的来源，两者可能不同。网页展开执行记录可以同时看到这两组材料。体验模式也遵守用户指定的来源和日期等缺失信息限制，但仍是词法摘录，不会调用推理服务。
+
+在个人模式启用本地规划后，检查问题是在问规则还是问例题。首位讲义能提供明确的顺序或条件关系、候选仅有简略笔记或例题时，引入条件式校正。用户指定资料类型、例题或具体数值时不应用这条规则。另有针对单一来源的主题核对。若重查得到相同的有序片段列表，返回 needs_input。上述启发式规则在表达含糊或多处数字并存时仍可能失败。

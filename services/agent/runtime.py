@@ -82,6 +82,7 @@ async def run(task: Task, gateway=None, emit=None, baseline=False):
             steps=steps,
             policy=policy,
             usage=gateway.usage,
+            first_retrieval=(gateway.first_retrieval or [])[:5],
             run_id=run_id,
             version=version,
             duration_ms=int((time.monotonic() - start) * 1000),
@@ -153,7 +154,7 @@ async def run(task: Task, gateway=None, emit=None, baseline=False):
                         ):
                             await log("lexical_fallback", len(ranking))
                     if not baseline:
-                        if gateway.planning:
+                        if gateway.planning or getattr(gateway, "preview_scope", False):
                             ranking = scoped_rank(
                                 ranking, sources, task.query, task.mode, lexical
                             )
@@ -169,6 +170,17 @@ async def run(task: Task, gateway=None, emit=None, baseline=False):
                         gateway.first_retrieval = ranking[:5]
                     await log("search", len(ranking))
                     if ranking:
+                        if (
+                            gateway.local_json
+                            and gateway.planning
+                            and len(searched) > 1
+                            and ranking[:5] == list(seen)
+                        ):
+                            await log("no_new_evidence")
+                            return result(
+                                "needs_input",
+                                "重查没有找到新的依据，请补充相关资料或明确要查的内容。",
+                            )
                         action = Decision(
                             action="read", ids=ranking[: 1 if baseline else 5]
                         )
@@ -181,6 +193,10 @@ async def run(task: Task, gateway=None, emit=None, baseline=False):
                     ):
                         await log("scope_guard")
                         break
+                    if gateway.planning and len(searched) > 1:
+                        # A narrower query may change which passage ranks first,
+                        # even if it does not introduce any new source IDs.
+                        seen = {}
                     for i in action.ids:
                         seen[i] = sources[i]
                     await log("read", len(action.ids))
@@ -237,7 +253,9 @@ async def run(task: Task, gateway=None, emit=None, baseline=False):
                             choice = await choose(gateway, state, len(searched) > 1)
                             await log("plan_" + choice.action)
                             if getattr(gateway, "reranked", False):
-                                await log("source_rerank")
+                                await log(
+                                    getattr(gateway, "rerank_reason", "source_rerank")
+                                )
                             if choice.action == "search":
                                 action = Decision(action="search", query=choice.keyword)
                                 continue

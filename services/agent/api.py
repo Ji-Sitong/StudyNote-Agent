@@ -2,7 +2,7 @@ import asyncio
 import hashlib
 import hmac
 import os
-from contextlib import suppress
+from contextlib import asynccontextmanager, suppress
 from pathlib import Path
 from typing import Annotated
 
@@ -33,7 +33,15 @@ def create_app():
         )
     Gateway()
     store = Store(os.getenv("DATABASE_URL", "sqlite:///agent.sqlite"))
-    app = FastAPI(title="StudyNote Agent", version="0.3.0")
+
+    @asynccontextmanager
+    async def lifespan(app):
+        try:
+            yield
+        finally:
+            await asyncio.to_thread(store.engine.dispose)
+
+    app = FastAPI(title="StudyNote Agent", version="0.4.0", lifespan=lifespan)
     limit = asyncio.Semaphore(4)
 
     def identity(authorization: Annotated[str, Header()] = ""):
@@ -56,6 +64,7 @@ def create_app():
         gateway = Gateway()
         gateway.model = gateway.embedding = ""
         gateway.planning = gateway.local_json = False
+        gateway.preview_scope = True
         async with limit:
             return await run(task, gateway=gateway)
 

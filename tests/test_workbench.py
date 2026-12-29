@@ -4,8 +4,6 @@ import os
 import pytest
 from fastapi.testclient import TestClient
 
-from evals.study import summarize
-from evals.study_cases import cases
 from services.agent.api import create_app
 from services.agent.gateway import Gateway
 from services.agent.plans import requested_steps, route
@@ -30,7 +28,23 @@ def test_demo_uses_no_credentials_or_model(tmp_path, monkeypatch):
         for file in ("", "studio.js", "studio.css"):
             assert c.get("/demo/" + file).is_success
         assert c.get("/demo/../api.py").status_code == 404
-        payload = next(cases()).task.model_dump()
+        payload = {
+            "query": "讲义里的队列要点",
+            "sources": [
+                {
+                    "id": "a",
+                    "kind": "pdf",
+                    "page": "p1",
+                    "text": "队列的要点是先进先出。",
+                },
+                {"id": "b", "kind": "note", "page": "p2", "text": "队列的要点。"},
+            ],
+        }
+        preview = c.post("/demo/run", json=payload).json()
+        assert preview["citations"] == preview["first_retrieval"] == ["a"]
+        missing = dict(payload, query="队列一课的考试日期？")
+        ans = c.post("/demo/run", json=missing).json()
+        assert ans["status"] == "needs_input" and not ans["citations"]
         assert c.post("/v1/runs", json=payload).status_code == 401
         assert c.post("/demo/run", json=payload).json()["policy"] == "offline"
         assert not c.get("/v1/plans").is_success
@@ -60,30 +74,6 @@ def test_scope_ambiguity():
 def test_bad_vector(row):
     with pytest.raises(ValueError):
         validate_vector(row)
-
-
-def test_fixture_separation_and_metrics():
-    items = list(cases())
-    dev = {x.text for c in items if c.split == "dev" for x in c.task.sources}
-    held = {x.text for c in items if c.split == "holdout" for x in c.task.sources}
-    assert not dev.intersection(held)
-    assert len({c.key for c in items}) == 60
-    report = summarize(
-        [
-            {
-                "expected": ["a"],
-                "cited": ["b"],
-                "retrieved": ["a"],
-                "ms": 42,
-                "passed": False,
-                "tokens": 10,
-                "calls": 2,
-                "tools": [],
-                "category": "direct",
-            }
-        ]
-    )
-    assert report["checks"] == [0, 1] and report["citation_precision"] == [0, 1]
 
 
 @pytest.mark.skipif(

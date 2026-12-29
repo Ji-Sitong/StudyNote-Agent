@@ -9,7 +9,7 @@ const materials = [
   ["note","我的笔记","第 1 页"],["pdf","课堂讲义","第 2 页"],["caption","课堂字幕","00:35"]
 ];
 const modes = {ask:"开始提问",compare:"开始查漏",cards:"生成卡片"};
-const labels = {search:"检索",read:"读取原文",rrf:"融合检索",pgvector:"向量检索",recall_evidence:"沿用相关证据",scope_filter:"筛选范围",plan_use:"选择来源",plan_search:"重查",plan_clarify:"追问",select_evidence:"选取证据",model:"模型处理",source_rerank:"校正来源",verified_quote:"核实摘录",source_fallback:"回退原文",validate_sources:"检查引用",clarify:"请求补充",insufficient_evidence:"证据不足",lexical_fallback:"关键词检索"};
+const labels = {quantity_rule:"核对数量关系",order_rule:"核对顺序规则",no_new_evidence:"重查未补充依据",single_example_value:"核对例题数值",card_topic_match:"匹配制卡主题",search:"检索",read:"读取原文",rrf:"融合检索",pgvector:"向量检索",recall_evidence:"沿用相关证据",scope_filter:"筛选范围",plan_use:"选择来源",plan_search:"重查",plan_clarify:"追问",select_evidence:"选取证据",model:"模型处理",source_rerank:"校正来源",verified_quote:"核实摘录",source_fallback:"回退原文",validate_sources:"检查引用",clarify:"请求补充",insufficient_evidence:"证据不足",lexical_fallback:"关键词检索"};
 let mode="compare",code="",active=null,card=null;
 const docs=[];
 function el(tag,text,cls){
@@ -29,6 +29,7 @@ function clear(){
   $("empty").hidden=false;$("out").hidden=true;
   $("timing").textContent=$("status").textContent="";
   $("answer").textContent=$("trace").textContent="";
+  $("result-title").textContent="学习结果";$("sourcesUsed").textContent="";
   $("refs").replaceChildren();$("save").hidden=true;
   $("go").textContent=modes[mode]+"  ↗";
   docs.forEach(d=>d.panel.classList.remove("marked"));
@@ -77,6 +78,9 @@ function display(r){
   $("out").hidden=false;$("empty").hidden=true;
   $("timing").textContent=(r.policy==="model"?"模型模式":"本机摘录")+" · "+r.duration_ms+" ms";
   $("answer").textContent=r.answer;
+  const names=ids=>ids.map(id=>docs.find(x=>x.id===id)?.name).filter(Boolean).join("、")||"无";
+  $("sourcesUsed").textContent="首轮检索　"+names(r.first_retrieval||[])+"\n最终引用　"+names(r.citations);
+  $("result-title").textContent=({needs_input:"请补充资料",stopped:"本次未完成",draft:"复习卡草稿"})[r.status]||"学习结果";
   $("trace").textContent=r.steps.map(s=>(labels[s.tool]||s.tool)+(s.hits?" ("+s.hits+")":"")+(s.elapsed_ms?" · "+s.elapsed_ms+"ms":"")).join(" → ");
   for(const id of r.citations){
     const d=docs.find(x=>x.id===id);if(!d)continue;

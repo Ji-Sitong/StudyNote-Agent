@@ -51,4 +51,5 @@ class Result(Strict):
     usage: dict[str, int]
     policy: str
     duration_ms: int
+    first_retrieval: list[str] = Field(default_factory=list, max_length=5)
     version: str

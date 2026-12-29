@@ -24,3 +24,5 @@ dist/
 build/
 local.properties
 /infra/langfuse/.env
+
+/evals/results/

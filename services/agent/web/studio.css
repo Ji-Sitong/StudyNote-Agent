@@ -69,3 +69,5 @@ dialog::backdrop{background:#19335155;backdrop-filter:blur(3px)}
 dialog p{margin:16px 0}
 dialog input{margin-top:9px}
 @media(max-width:800px){.grid{grid-template-columns:1fr}.lead{align-items:flex-start;flex-direction:column;margin:24px 0 18px}.paper{padding:18px}.brand span{display:none}h1{font-size:25px}.bar{height:60px}.subtle{padding:8px 10px}.column{min-width:0}.source textarea{font-size:16px}.source{padding:12px}.tabs button{font-size:14px}.primary{padding:11px 15px}.query{scroll-margin-top:10px}}
+
+#sourcesUsed{white-space:pre-line;line-height:1.8;color:#18263e}
